@@ -14,8 +14,8 @@ const doc = (file, crumb, title, lede, sections, description) => ({
 });
 
 const credits = () => {
-  const seen = new Map(Object.values(images).map((i) => [i.file, i]));
-  return `<ul class="credits">${[...seen.values()].map((i) => `<li>${ext(i.source, esc(i.title))} — ${esc(i.author)}, ${i.licenseUrl ? ext(i.licenseUrl, esc(i.license)) : esc(i.license)}. Imagen redimensionada o recortada.</li>`).join('')}</ul>`;
+  const seen = new Map(Object.values(images).flatMap((i) => i.sources).map((s) => [s.title, s]));
+  return `<p>Las fotografías del sitio son composiciones ilustrativas realizadas a partir de estas imágenes (recortadas, giradas y colocadas sobre un fondo). Las composiciones que derivan de imágenes con licencia «CC BY-SA» se ofrecen bajo esa misma licencia.</p><ul class="credits">${[...seen.values()].map((i) => `<li>${ext(i.source, esc(i.title))} — ${esc(i.author)}, ${i.licenseUrl ? ext(i.licenseUrl, esc(i.license)) : esc(i.license)}. </li>`).join('')}</ul>`;
 };
 
 export const avisoLegal = () => doc('aviso-legal', 'Aviso legal', 'Aviso <em>legal</em>', `Información sobre el titular de este sitio web, ${N}.`, [

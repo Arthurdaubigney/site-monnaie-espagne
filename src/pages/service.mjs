@@ -11,7 +11,7 @@ export const tasacion = {
   ${pageHero('Tasación y compra', 'Nuestro método', 'Tasación numismática y <em>compra de colecciones</em>', 'Un método riguroso, claro y confidencial para valorar sus monedas y billetes y, si usted lo desea, comprarlos.')}
   <section class="section" aria-labelledby="intro">
     <div class="wrap media-split">
-      <div class="media reveal"><div class="photo-frame">${img('band')}<div class="badge-float"><b>4 criterios</b>para valorar con rigor</div></div></div>
+      <div class="media reveal"><div class="photo-frame">${img('duroBig')}<div class="badge-float"><b>4 criterios</b>para valorar con rigor</div></div></div>
       <div><span class="eyebrow reveal">${ZONE}</span><h2 id="intro" class="reveal" style="--i:1">Una mirada atenta, <em>una valoración justa</em></h2>
       <div class="prose reveal" style="--i:2"><p>Examinamos cada moneda y cada billete con la misma exigencia: identificar la pieza, medir su estado y situarla en el mercado de coleccionismo.</p><p>Ya sea usted coleccionista o haya heredado una colección, le explicamos el porqué de cada cifra.</p></div></div>
     </div>

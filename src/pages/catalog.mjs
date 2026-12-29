@@ -43,14 +43,14 @@ export const monedas = {
     <div class="wrap">
       ${head2('Categorías', 'cats', 'Cuatro familias de <em>monedas españolas</em>', 'Cada categoría se estudia con sus propios criterios: conservación, rareza, tirada y cotización del metal.')}
       ${cats([
-        ['oro', 'onza', 'I', 'Monedas de <em>oro</em>', 'Se valoran por su rareza además de por su contenido en oro.', ['Onzas u 8 escudos', 'Escudos', 'Isabel II', 'Alfonso XII', '100 pesetas 1897']],
-        ['reales', 'reales', 'II', 'Reales de <em>a ocho</em>', 'La gran moneda de plata hispánica, acuñada en España y en América, que circuló por todo el mundo.', ['Columnarios', 'De busto', 'Macuquinas', '2 y 4 reales']],
-        ['plata', 'duro12', 'III', 'Duros y pesetas de <em>plata</em>', 'Las monedas de plata de la peseta, desde 1869 hasta principios del siglo XX.', ['5 pesetas', 'Amadeo I', 'Alfonso XII', 'Alfonso XIII']],
+        ['oro', 'oroCat', 'I', 'Monedas de <em>oro</em>', 'Se valoran por su rareza además de por su contenido en oro.', ['Onzas u 8 escudos', 'Escudos', 'Isabel II', 'Alfonso XII', '100 pesetas 1897']],
+        ['reales', 'realCat', 'II', 'Reales de <em>a ocho</em>', 'La gran moneda de plata hispánica, acuñada en España y en América, que circuló por todo el mundo.', ['Columnarios', 'De busto', 'Macuquinas', '2 y 4 reales']],
+        ['plata', 'duroBig', 'III', 'Duros y pesetas de <em>plata</em>', 'Las monedas de plata de la peseta, desde 1869 hasta principios del siglo XX.', ['5 pesetas', 'Amadeo I', 'Alfonso XII', 'Alfonso XIII']],
         ['republica', 'rep', 'IV', 'Segunda República y <em>Guerra Civil</em>', 'Emisiones de 1931 a 1939, incluidas las monedas acuñadas en plena guerra.', ['1 peseta 1933', '1 peseta 1937', 'Céntimos', 'Emisiones locales']],
       ])}
     </div>
   </section>
-  ${mosaic([['pillarCoins', 'Monedas de oro'], ['band', 'Plata histórica'], ['dosEscudos', 'Escudos'], ['duro13', 'Duros de 5 pesetas'], ['reales', 'Reales de a ocho'], ['rep', 'Segunda República']])}
+  ${mosaic([['oroCat', 'Monedas de oro'], ['real8', 'Plata histórica'], ['dosEscudos', 'Escudos'], ['duro13', 'Duros de 5 pesetas'], ['reales', 'Reales de a ocho'], ['rep', 'Segunda República']])}
   <section class="section" aria-labelledby="valor">
     <div class="wrap media-split rev">
       <div class="media reveal">${figPrima}</div>
@@ -97,7 +97,7 @@ export const billetes = {
       ${head2('Categorías', 'cats', 'Cuatro épocas del <em>billete español</em>', 'En el papel moneda, un pliegue, una serie o una firma pueden cambiar la cotización.')}
       ${cats([
         ['siglo-xix', 'b1874', 'I', 'Billetes del <em>siglo XIX</em>', 'Las primeras emisiones del Banco de España y de los bancos provinciales, escasas y muy apreciadas.', ['Banco de España', 'Bancos provinciales', 'Banco de San Fernando']],
-        ['alfonso-xiii', 'b50', 'II', 'Reinado de <em>Alfonso XIII</em>', 'Grandes retratos de la historia y la cultura españolas en billetes de 25 a 1.000 pesetas.', ['25 pesetas', '50 pesetas', '100 pesetas', '1.000 pesetas']],
+        ['alfonso-xiii', 'bprewar', 'II', 'Reinado de <em>Alfonso XIII</em>', 'Grandes retratos de la historia y la cultura españolas en billetes de 25 a 1.000 pesetas.', ['25 pesetas', '50 pesetas', '100 pesetas', '1.000 pesetas']],
         ['republica', 'bcivil', 'III', 'República y <em>Guerra Civil</em>', 'Emisiones de ambos bandos, certificados de plata y billetes de ayuntamientos y comités.', ['Segunda República', 'Emisiones de guerra', 'Billetes locales']],
         ['franquismo', 'bfranco', 'IV', 'Época <em>franquista</em>', 'Billetes emitidos entre la posguerra y 1975, desde 1 peseta hasta 1.000 pesetas.', ['1 a 25 pesetas', '100 pesetas', '500 pesetas', '1.000 pesetas']],
       ])}

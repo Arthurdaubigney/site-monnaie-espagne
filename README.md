@@ -16,4 +16,4 @@ En Tally: campos nombre, teléfono, email, código postal, descripción y fotos.
 
 ## Contenido
 - Textos: `src/pages/`. Precios orientativos: `src/pages/pieces-data.mjs`.
-- Imágenes: Wikimedia Commons; autores y licencias en `src/images.json`, publicados en `/aviso-legal`.
+- Imágenes: composiciones a partir de fotografías de Wikimedia Commons; fuentes y licencias en `src/images.json`, publicadas en `/aviso-legal`.
